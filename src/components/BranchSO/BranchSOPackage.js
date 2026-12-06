@@ -60,7 +60,7 @@ export default function BranchSOPackage({ packageSection = {}, location = "" }) 
                                 )}
                                 {packageSection.rightDescription && (
                                     <div
-                                        className="text-white/85 text-sm sm:text-base leading-relaxed mb-6 [&_p]:mb-3 [&_p:last-child]:mb-0 [&_strong]:text-white [&_ul]:list-disc [&_ul]:pl-5 [&_ul]:my-3"
+                                        className="branch-so-pkg-right text-white/90 text-sm sm:text-base leading-relaxed mb-6 [&_p]:mb-3 [&_p:last-child]:mb-0 [&_strong]:text-white [&_ul]:list-disc [&_ul]:pl-5 [&_ul]:my-3"
                                         dangerouslySetInnerHTML={{
                                             __html: sanitize(packageSection.rightDescription),
                                         }}
@@ -100,6 +100,25 @@ export default function BranchSOPackage({ packageSection = {}, location = "" }) 
                         color: #a8204b;
                         font-size: 0.9rem;
                         font-weight: 700;
+                    }
+                    .branch-so-pkg-right,
+                    .branch-so-pkg-right p,
+                    .branch-so-pkg-right span,
+                    .branch-so-pkg-right li,
+                    .branch-so-pkg-right div,
+                    .branch-so-pkg-right em {
+                        color: rgba(255, 255, 255, 0.9) !important;
+                    }
+                    .branch-so-pkg-right strong,
+                    .branch-so-pkg-right b,
+                    .branch-so-pkg-right h1,
+                    .branch-so-pkg-right h2,
+                    .branch-so-pkg-right h3,
+                    .branch-so-pkg-right h4 {
+                        color: #ffffff !important;
+                    }
+                    .branch-so-pkg-right a {
+                        color: #fda4af !important;
                     }
                 `}</style>
             </section>

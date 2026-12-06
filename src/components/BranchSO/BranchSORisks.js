@@ -125,6 +125,25 @@ export default function BranchSORisks({ risksSection = {}, location = "" }) {
                         font-size: 0.9rem;
                         font-weight: 700;
                     }
+                    .branch-so-risks-right,
+                    .branch-so-risks-right p,
+                    .branch-so-risks-right span,
+                    .branch-so-risks-right li,
+                    .branch-so-risks-right div,
+                    .branch-so-risks-right em {
+                        color: rgba(255, 255, 255, 0.9) !important;
+                    }
+                    .branch-so-risks-right strong,
+                    .branch-so-risks-right b,
+                    .branch-so-risks-right h1,
+                    .branch-so-risks-right h2,
+                    .branch-so-risks-right h3,
+                    .branch-so-risks-right h4 {
+                        color: #ffffff !important;
+                    }
+                    .branch-so-risks-right a {
+                        color: #fda4af !important;
+                    }
                 `}</style>
             </section>
 
