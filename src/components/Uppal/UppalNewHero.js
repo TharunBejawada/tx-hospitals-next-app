@@ -64,9 +64,9 @@ const HeroSearchableSelect = ({ label, placeholder, options, value, onChange, ic
                     }}
                 />
                 <ChevronDown className="absolute right-3 top-1/2 -translate-y-1/2 text-white/60 w-[14px] h-[14px] z-10 pointer-events-none" />
-                
+
                 {isOpen && !disabled && (
-                    <div 
+                    <div
                         className="absolute left-0 right-0 mt-1 max-h-48 overflow-y-auto rounded-lg shadow-xl z-50 py-1"
                         style={{
                             background: 'rgb(48, 8, 24)',
@@ -149,12 +149,12 @@ const UppalNewHero = () => {
 
     const getDoctorsForLocation = (loc) => {
         if (!loc) return [];
-        return allDoctors.filter(doc => 
+        return allDoctors.filter(doc =>
             doc.location && doc.location.toLowerCase().includes(loc.toLowerCase())
         );
     };
 
-    const doctorOptions = getDoctorsForLocation('Uppal').map(doctor => 
+    const doctorOptions = getDoctorsForLocation('Uppal').map(doctor =>
         `${doctor.name} - ${doctor.department || doctor.designation || 'Specialist'}`
     );
 
@@ -340,7 +340,7 @@ const UppalNewHero = () => {
                             placeholder="Select Location"
                             options={["Banjara Hills", "Kachiguda", "Miyapur", "Uppal"]}
                             value={formData.location}
-                            onChange={(e) => {}}
+                            onChange={(e) => { }}
                             icon={MapPin}
                             disabled={true}
                         />

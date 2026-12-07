@@ -8,26 +8,30 @@ import CONFIG from '@/config';
 const BRANCH_METADATA = {
     "uppal-doctors": {
         location: "Uppal",
-        title: "Specialist Doctors in Uppal, Hyderabad | TX Hospitals Uppal",
+        title: "TX Hospitals Uppal Doctors | Specialists in Uppal, Hyderabad",
         description: "Meet specialist doctors in uppal at TX Hospitals Uppal: cardiology, neurology, nephrology, urology, gynaecology, gastro, ortho, ENT & more. Call +91 91445 14459",
+        keywords: "doctors in Uppal, top doctors in Uppal Hyderabad, best surgeons in Uppal, TX Hospitals Uppal doctors list, hospital doctors Uppal",
         heading: "Specialist Doctors at TX Hospitals Uppal, Hyderabad",
     },
     "miyapur-doctors": {
         location: "Miyapur",
         title: "Best Specialist Doctors in Miyapur, Hyderabad | TX Hospitals",
-        description: "Find top specialist doctors and surgeons at TX Hospitals Miyapur, Hyderabad. Browse specialists by department, OPD availability, and book consultations.",
+        description: "Find Specialist doctors in Miyapur, Hyderabad at TX Hospitals. Search by specialty and view doctor profiles and qualifications. For appointments, call 09144514459.",
+        keywords: "doctors in Miyapur, top doctors in Miyapur Hyderabad, best surgeons in Miyapur, TX Hospitals Miyapur doctors list, hospital doctors Miyapur",
         heading: "Best Specialist Doctors in Miyapur, Hyderabad",
     },
     "kachiguda-doctors": {
         location: "Kachiguda",
-        title: "Best Specialist Doctors in Kachiguda, Hyderabad | TX Hospitals",
-        description: "Find top specialist doctors and surgeons at TX Hospitals Kachiguda, Hyderabad. Browse specialists by department, OPD availability, and book consultations",
-        heading: "The Physicians Behind Your Care",
+        title: "TX Hospital Kachiguda Doctors | Specialists in Hyderabad",
+        description: "Book an appointment with specialist doctors at TX Hospitals Kachiguda, Hyderabad: cardiology, oncology, neurology, gastroenterology, and more. Call 09144514459.",
+        keywords: "doctors in Kachiguda, top doctors in Kachiguda Hyderabad, best surgeons in Kachiguda, TX Hospitals Kachiguda doctors list, hospital doctors Kachiguda",
+        heading: "Find a Doctor at TX Hospital Kachiguda, Hyderabad",
     },
     "banjara-hills-doctors": {
         location: "Banjara Hills",
-        title: "Best Doctors in Banjara Hills, Hyderabad | TX Hospitals",
-        description: "Find experienced specialist doctors at TX Hospitals, Banjara Hills, Hyderabad. Explore doctor profiles by specialty and book your appointment online.",
+        title: "Find Best Doctors in Banjara Hills, Hyderabad | TX Hospitals",
+        description: "Find doctors in Banjara Hills, Hyderabad at TX Hospitals. View doctor profiles, qualifications and specialties. To book an appointment, call 09144514459.",
+        keywords: "doctors in Banjara Hills, top doctors in Banjara Hills Hyderabad, best surgeons in Banjara Hills, TX Hospitals Banjara Hills doctors list, hospital doctors Banjara Hills",
         heading: "Find Specialist Doctors in Banjara Hills, Hyderabad",
     },
 };
@@ -86,7 +90,7 @@ export async function getServerSideProps(context) {
                 if (Array.isArray(fallback?.data) && fallback.data.length > 0) {
                     initialDoctors = fallback.data;
                 }
-            } catch (_) {}
+            } catch (_) { }
         }
 
         return {
@@ -96,6 +100,7 @@ export async function getServerSideProps(context) {
                 canonicalSlug,
                 pageTitle: branchMeta.title,
                 pageDescription: branchMeta.description,
+                pageKeywords: branchMeta.keywords,
                 pageHeading: branchMeta.heading,
             }
         };
@@ -108,6 +113,7 @@ export async function getServerSideProps(context) {
                 canonicalSlug,
                 pageTitle: branchMeta.title,
                 pageDescription: branchMeta.description,
+                pageKeywords: branchMeta.keywords,
                 pageHeading: branchMeta.heading,
             }
         };
@@ -120,9 +126,9 @@ export default function BranchDoctor_Page({
     canonicalSlug,
     pageTitle,
     pageDescription,
+    pageKeywords,
     pageHeading,
 }) {
-    const pageKeywords = `doctors in ${initialLocation}, top doctors in ${initialLocation} Hyderabad, best surgeons in ${initialLocation}, TX Hospitals ${initialLocation} doctors list, hospital doctors ${initialLocation}`;
     const canonicalUrl = `https://txhospitals.in/find-doctor/${canonicalSlug}/`;
 
     return (

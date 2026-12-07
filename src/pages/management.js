@@ -8,8 +8,8 @@ export default function Management_Page() {
     return (
         <>
             <Head>
-                <title>TX Hospitals – Leading Multi-Specialty Hospitals in Hyderabad</title>
-                <meta name="description" content="TX Hospitals offers world-class multi-specialty care in Hyderabad across Uppal, Kachiguda & Banjara Hills—with advanced diagnostics, expert doctors, and patient-centric services." />
+                <title>TX Hospitals Management | Leadership Team in Hyderabad</title>
+                <meta name="description" content="Meet the TX Hospitals management team: directors, COOs, finance and HR leaders behind our 4 Hyderabad hospitals. Questions? Call 09144514459 to connect." />
                 <meta name="keywords" content="TX Hospitals Hyderabad, Multi-specialty hospital Hyderabad, Super specialty hospital Hyderabad, Best hospital in Hyderabad, Top Hospitals in Hyderabad" />
             </Head>
             <SecondaryLayout>

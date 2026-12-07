@@ -8,8 +8,8 @@ export default function VisitorsGuidelines() {
     return (
         <>
             <Head>
-                <title>Visitor Guidelines | TX Hospitals</title>
-                <meta name="description" content="Visitors’ guidelines at TX hospitals include visiting hours, social distancing, and precautions that should be taken while visiting patients. We use a range of security measures including the use of CCTV cameras." />
+                <title>Visitor Guidelines and Visiting Hours | TX Hospitals</title>
+                <meta name="description" content="Check the visitor guidelines at TX Hospitals, Hyderabad, for visitor passes, ward access and hand hygiene. To confirm visiting hours, call 09144514459." />
                 <meta name="keywords" content="tx hospitals in hyderabad, tx hospitals in uppal, tx hospitals in kachiguda, tx hospitals banjarahills, best multi speciality hospital in hyderabad,multi speciality hospital in uppal, multi speciality hospital in banjara hills,best patient care hospital,visitors guidelines." />
             </Head>
 

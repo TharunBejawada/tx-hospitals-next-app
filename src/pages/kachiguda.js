@@ -20,7 +20,8 @@ export default function KachigudaPage({ initialDoctors = [], initialBlogs = [] }
         <>
             <Head>
                 <title>Best Multi-Specialty Care in Kachiguda, Hyderabad | TX Hospitals</title>
-                <meta name="description" content="TX Hospitals Kachiguda offers world-class multi-specialty healthcare, 24/7 emergency, and top doctors. Book your free consultation today!" />
+                <meta name="description" content="TX Hospitals Kachiguda offers world-class multi-specialty healthcare, 24/7 emergency, and top doctors. Book your free consultation today!  091445 14459" />
+                <meta name="keywords" content="TX Hospital Kachiguda, TX Hospitals Kachiguda Hyderabad, hospitals in Kachiguda, Kachiguda hospital, multispeciality hospital in Kachiguda, emergency hospital Kachiguda, hospital near Kachiguda railway station, CGHS hospital Kachiguda, stroke hospital Kachiguda, cancer hospital Kachiguda, cardiology hospital Kachiguda, hospitals in Barkatpura, hospitals in Narayanguda." />
             </Head>
             <LocalitySchema
                 location="kachiguda"

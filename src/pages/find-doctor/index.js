@@ -40,7 +40,7 @@ export async function getServerSideProps(context) {
                 if (Array.isArray(fallback?.data) && fallback.data.length > 0) {
                     initialDoctors = fallback.data;
                 }
-            } catch (_) {}
+            } catch (_) { }
         }
 
         return {
@@ -61,11 +61,11 @@ export async function getServerSideProps(context) {
 }
 
 export default function FindDoctor_Page({ initialDoctors, initialLocation }) {
-    const pageTitle = "Find the Best Doctors in Hyderabad | TX Hospitals";
-    const pageDescription = "Find the best doctors in Hyderabad at TX Hospitals. Consult experienced specialists in cardiology, neurology, gastroenterology, orthopaedics, pediatrics & more.";
+    const pageTitle = "Best Doctors in Hyderabad | Book Appointment | TX Hospitals";
+    const pageDescription = "Find the best doctors in Hyderabad at TX Hospitals: 122 specialists in 28 specialities across Banjara Hills, Kachiguda, Uppal & Miyapur. Book online today. 09144514459";
     const pageKeywords = "find doctor in Hyderabad, Top Doctors in Hyderabad, Best Doctors in Hyderabad, Top Surgeons in Hyderabad, Best Surgeons in Hyderabad, Find a Surgeons in Hyderabad, Hyderabad Doctors list, Hyderabad Doctors";
     const canonicalUrl = "https://txhospitals.in/find-doctor/";
-    const pageHeading = "Find the Top Doctors in Hyderabad,India";
+    const pageHeading = "Find the Best Doctors in Hyderabad at TX Hospitals";
 
     return (
         <>

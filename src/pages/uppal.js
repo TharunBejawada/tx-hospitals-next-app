@@ -23,7 +23,7 @@ export default function UppalPage({ initialDoctors = [], initialBlogs = [] }) {
                 <title>Best Hospital in Uppal, Hyderabad | TX Hospitals Uppal</title>
                 <meta name="description" content="TX Hospitals Uppal is a leading multi-specialty hospitals in Uppal, Hyderabad offering expert doctors, 24/7 emergency care, advanced treatments, ICU, and cashless insurance facilities." />
                 <meta name="keywords" content="TX Hospitals Uppal, Best Hospital in Uppal, Multi Specialty Hospital in Uppal, Hospital in Uppal Hyderabad, Best Hospital Near Uppal, Emergency Hospital in Uppal, 24/7 Hospital in Uppal, Healthcare Services in Uppal" />
-                
+
                 {/* Open Graph */}
                 <meta property="og:type" content="business.business" />
                 <meta property="og:title" content="TX Hospitals Uppal | Multispecialty Hospital in Hyderabad" />

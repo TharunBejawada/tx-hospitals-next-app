@@ -123,8 +123,8 @@ export default function SOLandingPage({ initialSurgeryOptions = [] }) {
                         </div>
                         <div className="flex flex-col text-white">
                             <h1 className="text-2xl text-center font-bold leading-snug mb-3">
-                                Get a Second Opinion from
-                                India’s Leading Surgeons
+                                Get a Second Opinion Before Surgery
+                                at TX Hospitals, Hyderabad
                             </h1>
                             <p className="text-base text-center leading-relaxed mb-2">
                                 Whether you’re uncertain about a diagnosis or

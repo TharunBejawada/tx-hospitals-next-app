@@ -11,7 +11,7 @@ import OurLocations from '@/components/HomePage/OurLocations';
 import Head from "next/head";
 import CONFIG from "@/config";
 
-const SocialSidebar = dynamic(() => import('@/components/HomePage/SocialSidebar'), { 
+const SocialSidebar = dynamic(() => import('@/components/HomePage/SocialSidebar'), {
     ssr: false,
     loading: () => null
 });
@@ -20,10 +20,10 @@ export default function HomePage({ initialBlogs = [] }) {
     return (
         <>
             <Head>
-                <title>TX Hospitals | Leading Multi-Specialty Hospitals Hyderabad</title>
-                <meta name="description" content="TX Hospitals offers world-class multi-specialty care in Hyderabad at Uppal, Kachiguda, Banjara Hills & Miyapur with expert doctors and advanced care." />
+                <title>Best Multispeciality Hospital in Hyderabad | TX Hospitals</title>
+                <meta name="description" content="TX Hospitals is a multispeciality hospital group in Hyderabad with branches at Uppal, Kachiguda, Banjara Hills & Miyapur. Call 091445 14459 to book now." />
                 <meta name="keywords" content="TX Hospitals Hyderabad, Multi-specialty hospital Hyderabad, Super specialty hospital Hyderabad, Best hospital in Hyderabad, Top Hospitals in Hyderabad" />
-                
+
                 {/* Preload critical LCP Hero Poster Image */}
                 <link rel="preload" as="image" href="/assets/Header/hero-poster.webp" type="image/webp" fetchPriority="high" />
 
@@ -43,7 +43,7 @@ export default function HomePage({ initialBlogs = [] }) {
                 <meta name="twitter:site" content="@txhospitals" />
             </Head>
             <Layout>
-                <h1 className="sr-only">TX Hospitals | Leading Multi-Specialty Hospitals Hyderabad</h1>
+                <h1 className="sr-only">TX Hospitals – Best Multispeciality Hospital in Hyderabad</h1>
                 <SocialSidebar />
                 <Specialities />
                 <DiseaseSearch />

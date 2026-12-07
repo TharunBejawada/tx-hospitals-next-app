@@ -9,7 +9,7 @@ export default function PatientsGuidelines() {
         <>
             <Head>
                 <title>Top Multispecialty Hospital in Hyderabad | TX Hospitals</title>
-                <meta name="description" content="Important guidelines for patients at TX Hospitals. Find information on patient rights, responsibilities, and guidelines for a smooth hospital experience." />
+                <meta name="description" content="Patient rights, responsibilities and visitor guidelines at TX Hospitals, Hyderabad: consent, privacy, fair pricing & more. Questions? Call 09144514459." />
                 <meta name="keywords" content="tx hospitals in hyderabad, tx hospitals in uppal, tx hospitals in kachiguda, tx hospitals banjarahills, best multi speciality hospital in hyderabad, patient guidelines, patient rights." />
             </Head>
 

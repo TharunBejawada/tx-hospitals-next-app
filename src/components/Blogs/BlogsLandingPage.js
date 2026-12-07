@@ -50,7 +50,7 @@ export default function BlogsLandingPage({ initialBlogs = null }) {
                     }
                 });
                 localStorage.setItem('slugMap', JSON.stringify(newMap));
-            } catch (_) {}
+            } catch (_) { }
             setLoading(false);
             return;
         }
@@ -148,7 +148,7 @@ export default function BlogsLandingPage({ initialBlogs = null }) {
             {isMobile ? (
                 <div className="-mt-5 px-2">
                     <h1 className="text-3xl text-left font-bold text-pink-700">
-                        Blogs
+                        Health Articles and Patient Guides from TX Hospitals
                     </h1>
                     <div className="mt-2 -mb-2">
                         <Breadcrumb items={breadcrumbItems} />
@@ -276,7 +276,6 @@ export default function BlogsLandingPage({ initialBlogs = null }) {
                                                     <img
                                                         src={blog.blogImage}
                                                         alt={blog.blogTitle}
-                                                        className="w-fit h-fit object-cover"
                                                         className="w-fit h-fit object-cover hover:scale-105 transition-transform duration-300" />
                                                     <div className="p-5 text-center flex-1 flex flex-col">
                                                         <h3 className="text-sm font-semibold text-gray-700 line-clamp-2">
@@ -285,8 +284,8 @@ export default function BlogsLandingPage({ initialBlogs = null }) {
                                                         <button
                                                             disabled={!blog.url || !blog.url.trim() || blog.url === "#"}
                                                             className={`mt-4 mx-auto py-2 px-2 bg-[#c72b5b] text-white font-semibold rounded-md transition-all ${!blog.url || !blog.url.trim() || blog.url === "#"
-                                                                    ? "opacity-50 cursor-not-allowed"
-                                                                    : "hover:bg-[#a41e46] cursor-pointer"
+                                                                ? "opacity-50 cursor-not-allowed"
+                                                                : "hover:bg-[#a41e46] cursor-pointer"
                                                                 }`}
                                                             onClick={(e) => {
                                                                 if (!blog.url || !blog.url.trim() || blog.url === "#") {
@@ -331,7 +330,6 @@ export default function BlogsLandingPage({ initialBlogs = null }) {
                                                     <img
                                                         src={blog.blogImage}
                                                         alt={blog.blogTitle}
-                                                        className="w-fit h-fit object-cover"
                                                         className="w-fit h-fit object-cover hover:scale-105 transition-transform duration-300" />
                                                     <div className="p-5 text-center flex-1 flex flex-col">
                                                         <h3 className="text-sm font-semibold text-gray-700 line-clamp-2">

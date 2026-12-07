@@ -13,11 +13,12 @@ export default function Doctors_Page() {
     return (
         <>
             <Head>
-                <title>Thank You - TX Hospitals</title>
+                <title>Thank You | Request Received | TX Hospitals</title>
                 <meta
                     name="description"
-                    content="You're welcome! If you need anything else, feel free to ask. Have a great day!"
+                    content="Thank you for contacting TX Hospitals, Hyderabad. Our team will call you shortly to confirm your request. For urgent medical help, call 09144514459 now."
                 />
+                <meta name="keywords" content="TX Hospitals, TX Hospitals Hyderabad, TX Hospitals thank you, TX Hospitals appointment request, TX Hospitals enquiry submitted" />
             </Head>
             <SecondaryLayout>
                 <ThankYouPage />

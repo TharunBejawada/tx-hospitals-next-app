@@ -8,8 +8,8 @@ export default function Overview_Page() {
     return (
         <>
             <Head>
-                <title>Best Multi-Super Specialty Hospital in Hyderabad | TX Hospitals</title>
-                <meta name="description" content="TX Hospitals is the best multi specialty health care hospital in Hyderabad. Providing highest quality healthcare services in kachiguda, uppal, banjarahills and all over hyderabad with cutting-edge technology and good infrastructure facilities." />
+                <title>About TX Hospitals: Multispecialty Hospitals in Hyderabad</title>
+                <meta name="description" content="TX Hospitals is a Hyderabad multispecialty hospital group since 2020, with hospitals in Banjara Hills, Kachiguda, Uppal & Miyapur. Book an appointment today 091445 14459" />
                 <meta name="keywords" content="best multi specialty hospital in uppal, best multi specialty hospital in kachiguda, best multi specialty hospital in banjarahills, best multi specialty hospital in hyderabad, top multi specialty hospital in kachiguda, top multi specialty hospital in uppal, top multi specialty hospital in banjarahills, top multispecialty hospital in hyderabad" />
             </Head>
             <SecondaryLayout>

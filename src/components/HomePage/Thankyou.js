@@ -112,7 +112,7 @@ export default function ThankYouPage() {
                     </div>
 
                     <h1 className={`${isMobile ? 'text-5xl' : 'text-7xl'} font-bold text-pink-700 mb-4 er`}>
-                        Thank You
+                        Thank You! Your Request Has Been Received
                     </h1>
                     <p className={`${isMobile ? 'text-2xl' : 'text-5xl'} font-semibold text-black mb-8 leading-tight`}>
                         Your form submitted successfully

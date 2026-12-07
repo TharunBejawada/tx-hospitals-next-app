@@ -61,7 +61,7 @@ of TX Hospitals.`,
         <section className="bg-[#f3f3f3] py-12">
             <div className="max-w-6xl mx-auto px-4 text-center">
                 <h1 className="text-3xl md:text-4xl font-bold text-[#a32035] mb-8">
-                    Board of Directors
+                    TX Hospitals Board of Directors
                 </h1>
 
                 <div className="flex flex-col gap-8">

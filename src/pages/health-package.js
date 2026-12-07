@@ -28,8 +28,9 @@ export default function Health_Packages({ initialPackages }) {
     return (
         <>
             <Head>
-                <title>Comprehensive Health Checks in Hyderabad | Preventive Care</title>
-                <meta name="description" content="Get comprehensive health checks in Hyderabad. Early detection, expert analysis, and personalized care plans for a healthier life. Book your health checkup today!" />
+                <title>Best Health Checkup Packages in Hyderabad | TX Hospitals</title>
+                <meta name="description" content="Book health checkup packages in Hyderabad at TX Hospitals: plans includes full body, master, cardiac & executive checkups. Call 091445 14459 to book now." />
+                <meta name="keywords" content="health checkup packages in Hyderabad, full body checkup in Hyderabad, full body health checkup in Hyderabad, master health checkup in Hyderabad, executive health checkup, cardiac health checkup, whole body checkup, preventive health checkup, full body checkup price, TX Hospitals health checkup packages, kidney health checkup package, lungs health checkup package, gastro health checkup package, orthopedic health checkup package." />
             </Head>
             <SecondaryLayout>
                 <HPLandingPage initialPackages={initialPackages} />

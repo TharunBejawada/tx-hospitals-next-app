@@ -10,7 +10,7 @@ export default function OverviewSection() {
             {isMobile ? (
                 <section className="w-full mt-2">
                     <div className="bg-gray-50 text-center py-3">
-                        <h1 className="text-2xl font-semibold text-pink-700">Overview</h1>
+                        <h1 className="text-2xl font-semibold text-pink-700">About TX Hospitals: Multispecialty Hospitals in Hyderabad</h1>
                     </div>
                     <div className="relative -mt-3">
                         <img

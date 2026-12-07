@@ -20,8 +20,9 @@ export default function FAQs() {
     return (
         <>
             <Head>
-                <title>FAQs - TX Hospitals</title>
-                <meta name="description" content="Find answers to frequently asked questions about TX Hospitals' healthcare packages, appointments, insurance, services, and more. Get all the information you need." />
+                <title>TX Hospitals FAQs | Appointments, Insurance & Packages</title>
+                <meta name="description" content="Answers to common questions about TX Hospitals, Hyderabad: appointments, health packages, Mediclaim, lab reports, parking & more. Call 09144514459 today." />
+                <meta name="keywords" content="TX Hospitals FAQs, TX Hospitals Hyderabad FAQs, TX Hospitals appointment booking, book doctor appointment online TX Hospitals, TX Hospitals health checkup packages, TX Hospitals Mediclaim, TX Hospitals insurance, TX Hospitals tariff list, TX Hospitals lab reports, TX Hospitals parking, TX Hospitals walk-in consultation, TX Hospitals patient registration" />
             </Head>
             <SecondaryLayout>
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-2">
@@ -29,7 +30,7 @@ export default function FAQs() {
                 </div>
                 {isMobile ? (
                     <div className="mt-2 font-inter mb-2">
-                        <h1 className="text-xl p-1 font-bold text-pink-700">FAQs</h1>
+                        <h1 className="text-xl p-1 font-bold text-pink-700">TX Hospitals FAQs: Appointments, Insurance and Patient Services</h1>
                         <FAQSchema faqs={faqs} />
                         <div className="text-gray-700 p-1 leading-relaxed">
                             <div className="space-y-2">

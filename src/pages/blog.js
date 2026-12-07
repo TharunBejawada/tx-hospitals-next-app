@@ -33,8 +33,8 @@ export default function Blog_Page({ initialBlogs }) {
     return (
         <>
             <Head>
-                <title>TX Hospitals Health Blog – Awareness, Tips & Medical Updates</title>
-                <meta name="description" content="Explore medical insights, health tips, and awareness posts by TX Hospitals in Hyderabad—your go-to health and wellness blog for expert healthcare guidance." />
+                <title>TX Hospitals Health Blog | Symptoms, Treatment & Prevention</title>
+                <meta name="description" content="Explore medical insights, health tips, and awareness posts by TX Hospitals in Hyderabad. your go-to health and wellness blog for expert healthcare guidance. Call 09144514459." />
                 <meta name="keywords" content="TX Hospitals health blog" />
             </Head>
             <BlogListingSchema

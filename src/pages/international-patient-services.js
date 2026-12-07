@@ -10,8 +10,8 @@ export default function International_Patients() {
     return (
         <>
             <Head>
-                <title>Medical Tourism & International Patient Care in Hyderabad – TX Hospitals</title>
-                <meta name="description" content="TX Hospitals in Hyderabad offers dedicated international patient services—visa & travel planning, second opinions, translator support, and global-intelligent care." />
+                <title>International Patient Services in Hyderabad | TX Hospitals</title>
+                <meta name="description" content="TX Hospitals in Hyderabad offers dedicated international patient services. visa & travel planning, second opinions, translator support, and global-intelligent care. Call 09144514459." />
                 <meta name="keywords" content="International Patient Services Hyderabad, Medical tourism Hyderabad, International patients hospital Hyderabad, TX Hospitals medical tourism, Global patient care Hyderabad, Medical visa assistance Hyderabad" />
             </Head>
             {/* Structured Schema for FAQPage Rich Snippets in Search Engine Results */}

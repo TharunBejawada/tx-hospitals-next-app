@@ -26,6 +26,7 @@ export default function BanjaraHillsPage({ initialDoctors = [], initialBlogs = [
                     name="description"
                     content="Looking for the best hospital in Banjara Hills? TX Hospitals offers expert doctors, 24x7 emergency care, advanced ICU, cashless insurance, and specialist consultations. Book your free consultation today!"
                 />
+                <meta name="keywords" content="TX Hospital Banjara Hills, TX Hospitals Banjara Hills Hyderabad, hospitals in Banjara Hills, hospital in Banjara Hills, Banjara Hills hospital, multispeciality hospital Banjara Hills, NABH hospital Banjara Hills, CGHS hospital Banjara Hills, 24/7 emergency hospital Banjara Hills, kidney transplant hospital in Hyderabad, liver transplant hospital in Hyderabad, robotic surgery Banjara Hills, robotic knee replacement in Hyderabad, hospitals near Banjara Hills, hospitals in Jubilee Hills." />
                 <meta name="viewport" content="width=device-width, initial-scale=1" />
                 <link rel="icon" href="/favicon.ico" />
             </Head>

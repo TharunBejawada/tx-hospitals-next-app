@@ -8,8 +8,8 @@ export default function Second_Opinipon({ initialSurgeryOptions = [] }) {
     return (
         <>
             <Head>
-                <title>Surgery Care & Second Opinion in Hyderabad | TX Hospitals</title>
-                <meta name="description" content="TX Hospitals offers advanced surgery care in Hyderabad with expert surgeons, minimally invasive options, and a reliable second opinion for your treatment decisions." />
+                <title>Second Opinion Before Surgery in Hyderabad | TX Hospitals</title>
+                <meta name="description" content="Get a second opinion before surgery in Hyderabad at TX Hospitals. Senior surgeons review your reports in 24-48 hours, include robotic options. Call 09144514459." />
                 <meta name="keywords" content="Second opinion surgery Hyderabad, Surgery second opinion Hyderabad, Best second opinion hospital Hyderabad, Second opinion doctors Hyderabad, TX Hospitals second opinion" />
             </Head>
             <SecondaryLayout>
