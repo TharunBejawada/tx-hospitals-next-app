@@ -180,8 +180,9 @@ export const fetchRoutes = async (key, endpoint) => {
         }
 
         return data.map((item) => {
-            if (!item?.url || typeof item.url !== "string") return null;
-            const trimmed = item.url.trim();
+            const rawUrl = item?.url || item?.PageUrl || item?.PageData?.seo?.url;
+            if (!rawUrl || typeof rawUrl !== "string") return null;
+            const trimmed = rawUrl.trim();
             if (!trimmed) return null;
             return trimmed.startsWith("/") ? trimmed : `/${trimmed}`;
         }).filter(Boolean);

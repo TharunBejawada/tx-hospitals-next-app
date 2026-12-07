@@ -310,7 +310,7 @@ export default function BlogsLandingPage({ initialBlogs = null }) {
             ) : (
                 <div className="my-6 pl-5">
                     <h1 className="text-5xl text-left font-bold text-pink-700">
-                        Blogs
+                        Health Articles and Patient Guides from TX Hospitals
                     </h1>
                     <div className="pl-7 mt-4 -mb-4">
                         <Breadcrumb items={breadcrumbItems} />

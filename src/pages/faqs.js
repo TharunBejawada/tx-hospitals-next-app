@@ -70,7 +70,7 @@ export default function FAQs() {
                     </div>
                 ) : (
                     <div className="mt-5 px-10 font-inter mb-2">
-                        <h1 className="text-3xl p-2 font-bold text-pink-700">FAQs</h1>
+                        <h1 className="text-3xl p-2 font-bold text-pink-700">TX Hospitals FAQs: Appointments, Insurance and Patient Services</h1>
                         <FAQSchema faqs={faqs} />
                         <div className="text-gray-700 p-4 leading-relaxed">
                             <div className="space-y-4">

@@ -175,7 +175,7 @@ export default function HPLandingPage({ initialPackages = null }) {
                             {/* Left side text */}
                             <div className="text-white max-w-xl">
                                 <h1 className="text-4xl font-bold mb-4 leading-snug">
-                                    Health Checkup Packages
+                                    Health Checkup Packages in Hyderabad at TX Hospitals
                                 </h1>
                                 <p className="text-lg mb-8 text-gray-200">
                                     Comprehensive health screening

@@ -47,7 +47,7 @@ export default function OverviewSection() {
             ) : (
                 <section className="w-full">
                     <div className="bg-gray-50 pl-16 text-center py-8">
-                        <h1 className="text-4xl font-semibold text-pink-700">Overview</h1>
+                        <h1 className="text-4xl font-semibold text-pink-700">About TX Hospitals: Multispecialty Hospitals in Hyderabad</h1>
                     </div>
                     <div className="relative -mt-4 w-full h-[300px]">
                         <Image
