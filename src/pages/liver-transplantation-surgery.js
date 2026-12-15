@@ -80,7 +80,7 @@ export default function LiverTransplantationSurgery() {
     // Data Objects
     const heroData = {
         highlightedTitle: "Liver Transplantation Surgery",
-        subtitle: "in Hyderabad, India",
+        subtitle: "in Hyderabad",
         description: "Advanced Liver Transplant Care with Compassion, Precision & Global Standards. A new beginning awaits — hope, healing and world-class expertise.",
         bannerImage: "/assets/surgeries/live-transplant/Transplantation Surgery  Banner Image.webp",
         backgroundImage: "/assets/surgeries/live-transplant/Transplantation Surgery  Banner Image Back Box.webp",
@@ -275,8 +275,9 @@ export default function LiverTransplantationSurgery() {
     return (
         <>
             <Head>
-                <title>Best Liver Transplantation Surgery in Hyderabad, India | TX Hospitals</title>
-                <meta name="description" content="TX Hospitals offers advanced liver transplantation surgery in Hyderabad with expert surgeons and world-class facilities. Book your appointment today." />
+                <title>Best Liver Transplant Surgery in Hyderabad | TX Hospitals</title>
+                <meta name="description" content="TX Hospitals offers advanced liver transplant surgery in Hyderabad with expert surgeons and world-class facilities. Book your appointment today." />
+                <meta name='keywords' content='liver transplant in Hyderabad, liver transplantation in Hyderabad, liver transplant hospital in Hyderabad, best liver transplant hospital in Hyderabad, liver transplant center in Hyderabad, liver transplant surgeon in Hyderabad, liver transplant specialist in Hyderabad, liver transplant doctors in Hyderabad, liver transplant surgery in Hyderabad, liver transplant cost in Hyderabad, liver transplant procedure in Hyderabad, liver transplant evaluation in Hyderabad, living donor liver transplant in Hyderabad, deceased donor liver transplant in Hyderabad, pediatric liver transplant in Hyderabad, liver transplant hospital near me, liver transplant surgeon near me, liver transplant center near me' />
             </Head>
             <SecondaryLayout>
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-2">

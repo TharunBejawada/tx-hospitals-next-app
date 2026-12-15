@@ -95,7 +95,7 @@ export default function KidneyTransplantationSurgery() {
 
     const heroData = {
         highlightedTitle: "Kidney Transplantation Surgery",
-        subtitle: "in Hyderabad, India",
+        subtitle: "in Hyderabad",
         description: "Advanced Kidney Transplant Care with Compassion, Precision & Global Standards. A new beginning awaits — restored health, renewed freedom from dialysis and world-class expertise.",
         bannerImage: "/assets/surgeries/kidney-transplant/Transplantation Surgery  Banner Image.webp",
         backgroundImage: "/assets/surgeries/live-transplant/Transplantation Surgery  Banner Image Back Box.webp",
@@ -285,8 +285,9 @@ export default function KidneyTransplantationSurgery() {
     return (
         <>
             <Head>
-                <title>Best Kidney Transplantation Surgery in Hyderabad, India | TX Hospitals</title>
-                <meta name="description" content="TX Hospitals offers advanced kidney transplantation surgery in Hyderabad with expert surgeons and world-class facilities. Book your appointment today." />
+                <title>Best Kidney Transplant Surgery in Hyderabad | TX Hospitals</title>
+                <meta name="description" content="TX Hospitals offers advanced kidney transplant surgery in Hyderabad with expert surgeons and world-class facilities. Book your appointment today." />
+                <meta name="keywords" content="kidney transplant in Hyderabad, kidney transplantation in Hyderabad, kidney transplant hospital in Hyderabad, best kidney transplant hospital in Hyderabad, kidney transplant center in Hyderabad, kidney transplant surgeon in Hyderabad, kidney transplant specialist in Hyderabad, kidney transplant doctors in Hyderabad, kidney transplant surgery in Hyderabad, kidney transplant cost in Hyderabad, kidney transplant procedure in Hyderabad, kidney transplant evaluation in Hyderabad, living donor kidney transplant in Hyderabad, deceased donor kidney transplant in Hyderabad, kidney transplant hospital near me, kidney transplant surgeon near me, kidney transplant center near me" />
             </Head>
             <SecondaryLayout>
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-2">
