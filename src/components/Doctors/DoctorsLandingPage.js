@@ -153,6 +153,7 @@ export default function DoctorsLandingPage({ initialDoctors = null, initialLocat
         "ENT",
         "Internal Medicine",
         "Rheumatology",
+        "Radiology",
         "Skin & Cosmetic Care",
         "Dental & Maxillofacial",
         "Endocrinology",

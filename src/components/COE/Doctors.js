@@ -39,6 +39,7 @@ const DEPARTMENT_DISPLAY_NAMES = {
     "robotics-science": "Robotic Surgery",
     "ent": "ENT",
     "rheumatology": "Rheumatology",
+    "radiology": "Radiology",
 };
 
 const getDoctorDepartmentTitle = (dept) =>

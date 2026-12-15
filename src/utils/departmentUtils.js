@@ -75,6 +75,10 @@ export const departmentData = {
         title: "Rheumatology",
         image: "/assets/COE/Rheumatology.webp",
     },
+    "radiology": {
+        title: "Radiology",
+        image: "/assets/COE/Radiology.webp",
+    },
     "cardiothoracic-vascular-surgery": {
         title: "Cardiothoracic & Vascular Surgery",
         image: "/assets/COE/CARDIOTHORACIC &  Vascular Surgery.webp",

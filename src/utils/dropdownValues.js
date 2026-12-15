@@ -90,7 +90,8 @@ export const dropdowns = {
             { name: "Dental & Maxillofacial", path: "/specialities/dental-and-maxillofacial-care/" },
             { name: "Endocrinology", path: "/specialities/endocrinology/" },
             { name: "Opthalmology", path: "/specialities/eye-ophthalmology/" },
-            { name: "Anaesthesia & Pain management", path: "/specialities/anaesthesia-and-pain-management/" }
+            { name: "Anaesthesia & Pain management", path: "/specialities/anaesthesia-and-pain-management/" },
+            { name: "Radiology", path: "/specialities/radiology/" }
         ]
     },
     library: [
@@ -157,6 +158,7 @@ export const departments = [
     { name: "Dental & Maxillofacial", path: "/specialities/dental-and-maxillofacial-care/" },
     { name: "EYE/ Ophthalmology", path: "/specialities/eye-ophthalmology/" },
     { name: "Anaesthesia & Pain management", path: "/specialities/anaesthesia-and-pain-management/" },
+            { name: "Radiology", path: "/specialities/radiology/" },
 ];
 
 export const healthConditions = [

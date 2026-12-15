@@ -104,6 +104,7 @@ export default function Diagnosties({ department: propDepartment, initialData = 
             "robotics-science": "Robotic Surgery Specialist",
             "ent": "ENT Specialist",
             "rheumatology": "Rheumatologist",
+            "radiology": "Radiologist",
         };
         return doctorMap[dept] || "Specialist";
     };
@@ -129,6 +130,7 @@ export default function Diagnosties({ department: propDepartment, initialData = 
             "robotics-science": "Pediatric",
             "ent": "Ent",
             "rheumatology": "Rheumatology",
+            "radiology": "Radiology",
         };
         return departmentMap[dept] || "Specialist";
     };

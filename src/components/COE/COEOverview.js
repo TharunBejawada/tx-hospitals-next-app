@@ -72,6 +72,7 @@ export default function COEOverview({ department: propDepartment, initialData = 
             "robotics-science": "Pediatric",
             ent: "ENT",
             rheumatology: "Rheumatology",
+            radiology: "Radiology",
         };
         return departmentMap[dept] || "Specialist";
     };
@@ -182,6 +183,7 @@ export default function COEOverview({ department: propDepartment, initialData = 
             "robotics-science": "Robotic Surgery Specialist",
             ent: "ENT Specialist",
             rheumatology: "Rheumatologist",
+            radiology: "Radiologist",
         };
         return doctorMap[dept] || "Specialist";
     };
