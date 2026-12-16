@@ -418,6 +418,24 @@ export default function BlogDetails({ blogData, departments }) {
                                         </>
                                     )}
                                     <BlogDisclaimer />
+                                    {blogData?.tags && blogData.tags.length > 0 && (
+                                        <div className="flex flex-wrap gap-2 mt-4 mb-4 ">
+                                            <FaTags className="text-pink-700 w-5 h-5 mt-1" />
+                                            <p className="text-gray-600">
+                                                {blogData.tags.map((tag, index) => (
+                                                    <span key={index}>
+                                                        <button
+                                                            onClick={() => handleTagClick(tag.name)}
+                                                            className="hover:text-pink-700 transition-colors"
+                                                        >
+                                                            {tag.name}
+                                                        </button>
+                                                        {index < blogData.tags.length - 1 && ', '}
+                                                    </span>
+                                                ))}
+                                            </p>
+                                        </div>
+                                    )}
                                 </div>
                             </div>
                         </div>
@@ -476,7 +494,7 @@ export default function BlogDetails({ blogData, departments }) {
                             <h2 className="text-2xl mt-4 font-bold mb-4 border-b-4 border-pink-600 inline-block pb-1">
                                 Categories
                             </h2>
-                            <ul className="divide-y divide-gray-200">
+                            <ul className="divide-y divide-gray-200 max-h-[340px] overflow-y-auto pr-2">
                                 {departments.map((dept, index) => (
                                     <li
                                         key={index}
@@ -489,24 +507,6 @@ export default function BlogDetails({ blogData, departments }) {
                             </ul>
                         </div>
                     </div>
-                    {blogData?.tags && blogData.tags.length > 0 && (
-                        <div className="flex flex-wrap gap-2 mt-4 mb-4 pl-8">
-                            <FaTags className="text-pink-700 w-5 h-5 mt-1" />
-                            <p className="text-gray-600">
-                                {blogData.tags.map((tag, index) => (
-                                    <span key={index}>
-                                        <button
-                                            onClick={() => handleTagClick(tag.name)}
-                                            className="hover:text-pink-700 transition-colors"
-                                        >
-                                            {tag.name}
-                                        </button>
-                                        {index < blogData.tags.length - 1 && ', '}
-                                    </span>
-                                ))}
-                            </p>
-                        </div>
-                    )}
                 </div>
             )}
             <BookAppointmentForm showModal={showModal} setShowModal={setShowModal} />
