@@ -109,11 +109,27 @@ export async function getServerSideProps(context) {
                 initialDoctors = Array.isArray(docsRes?.data) ? docsRes.data : [];
             }
         } else if (initialRouteType === "dat-detail" && initialUrl) {
-            const res = await axios.get(`${CONFIG.API_BASE_URL}/new-dieseasesandtreatments/getNewDATbyURL/${encodeURIComponent(initialUrl)}`, { timeout });
-            initialData = Array.isArray(res?.data) ? res.data[0] : (res?.data || null);
+            const rawDatUrl = `/specialities/${slug[0]}/disease-and-treatment/${third}/`;
+            let res = await axios.get(`${CONFIG.API_BASE_URL}/new-dieseasesandtreatments/getNewDATbyURL/${encodeURIComponent(rawDatUrl)}`, { timeout }).catch(() => null);
+            let item = Array.isArray(res?.data) ? res.data[0] : (res?.data || null);
+            if (item) {
+                initialUrl = rawDatUrl;
+            } else if (slug[0] && slug[0] !== dep) {
+                res = await axios.get(`${CONFIG.API_BASE_URL}/new-dieseasesandtreatments/getNewDATbyURL/${encodeURIComponent(initialUrl)}`, { timeout }).catch(() => null);
+                item = Array.isArray(res?.data) ? res.data[0] : (res?.data || null);
+            }
+            initialData = item || null;
         } else if (initialRouteType === "procedure-detail" && initialUrl) {
-            const res = await axios.get(`${CONFIG.API_BASE_URL}/new-procedures/getNewProceduresbyURL/${encodeURIComponent(initialUrl)}`, { timeout });
-            initialData = Array.isArray(res?.data) ? res.data[0] : (res?.data || null);
+            const rawProcUrl = `/specialities/${slug[0]}/procedures/${third}/`;
+            let res = await axios.get(`${CONFIG.API_BASE_URL}/new-procedures/getNewProceduresbyURL/${encodeURIComponent(rawProcUrl)}`, { timeout }).catch(() => null);
+            let item = Array.isArray(res?.data) ? res.data[0] : (res?.data || null);
+            if (item) {
+                initialUrl = rawProcUrl;
+            } else if (slug[0] && slug[0] !== dep) {
+                res = await axios.get(`${CONFIG.API_BASE_URL}/new-procedures/getNewProceduresbyURL/${encodeURIComponent(initialUrl)}`, { timeout }).catch(() => null);
+                item = Array.isArray(res?.data) ? res.data[0] : (res?.data || null);
+            }
+            initialData = item || null;
         } else if (initialRouteType === "diagnostic-detail" && initialUrl) {
             let res = await axios.get(`${CONFIG.API_BASE_URL}/api/diagnostics-pages/by-url?url=${encodeURIComponent(initialUrl)}`, { timeout }).catch(() => null);
             if (!res?.data?.PageData && slug[0] && slug[0] !== dep) {
@@ -206,15 +222,15 @@ export default function CenterOfExcellencePage({
 
         if (second === "disease-and-treatment" && third) {
             setRouteType("dat-detail");
-            const fullUrl = `/specialities/${dep}/disease-and-treatment/${third}/`;
-            setUrl(fullUrl);
+            const rawUrl = `/specialities/${cleanSlug[0]}/disease-and-treatment/${third}/`;
+            setUrl(initialRouteType === "dat-detail" && initialUrl ? initialUrl : rawUrl);
             return;
         }
 
         if (second === "procedures" && third) {
             setRouteType("procedure-detail");
-            const fullUrl = `/specialities/${dep}/procedures/${third}/`;
-            setUrl(fullUrl);
+            const rawUrl = `/specialities/${cleanSlug[0]}/procedures/${third}/`;
+            setUrl(initialRouteType === "procedure-detail" && initialUrl ? initialUrl : rawUrl);
             return;
         }
 

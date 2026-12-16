@@ -38,18 +38,34 @@ export default function CallbackFooterSection() {
         return aPriority - bPriority;
     };
 
+    const normalizeFooterHref = (rawPath) => {
+        if (!rawPath || typeof rawPath !== "string") return "";
+        const trimmed = rawPath.trim();
+        if (!trimmed || trimmed === "#") return trimmed;
+        if (
+            trimmed.startsWith("/") ||
+            trimmed.startsWith("#") ||
+            /^(https?:|tel:|mailto:|javascript:)/i.test(trimmed)
+        ) {
+            return trimmed;
+        }
+        return `/${trimmed}`;
+    };
+
     const handleLinkClick = (e, urlPath) => {
-        if (!urlPath || urlPath.trim() === "") return;
-        const target = getLinkTarget(urlPath);
-        const isExternal = target === "_blank" || /^https?:\/\//i.test(urlPath);
+        const normalizedUrl = normalizeFooterHref(urlPath);
+        if (!normalizedUrl || normalizedUrl === "#") return;
+        const target = getLinkTarget(normalizedUrl);
+        const isExternal = target === "_blank" || /^https?:\/\//i.test(normalizedUrl);
         if (!isExternal && target !== "_blank") {
             e.preventDefault();
-            router.push(urlPath);
+            router.push(normalizedUrl);
         }
     };
 
     const renderLink = (item, isMobile = false) => {
-        const hasUrl = item?.urlPath && item.urlPath.trim() !== "";
+        const normalizedUrl = normalizeFooterHref(item?.urlPath);
+        const hasUrl = normalizedUrl !== "";
         if (!hasUrl) {
             return (
                 <span className={`text-white/70 opacity-70 cursor-default ${isMobile ? "text-xs" : "text-sm"} font-medium block`}>
@@ -58,15 +74,15 @@ export default function CallbackFooterSection() {
             );
         }
 
-        const target = getLinkTarget(item.urlPath);
-        const isExternal = target === "_blank" || /^https?:\/\//i.test(item.urlPath);
+        const target = getLinkTarget(normalizedUrl);
+        const isExternal = target === "_blank" || /^https?:\/\//i.test(normalizedUrl);
 
         return (
             <a
-                href={item.urlPath}
+                href={normalizedUrl}
                 target={target}
                 rel={target === "_blank" || isExternal ? "noopener noreferrer" : undefined}
-                onClick={(e) => handleLinkClick(e, item.urlPath)}
+                onClick={(e) => handleLinkClick(e, normalizedUrl)}
                 className={isMobile
                     ? "hover:underline hover:text-pink-300 transition-colors block text-xs"
                     : "text-white/80 hover:text-white hover:translate-x-1.5 transition-all duration-300 block text-sm font-medium"
