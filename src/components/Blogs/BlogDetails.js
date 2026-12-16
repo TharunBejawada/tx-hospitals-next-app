@@ -3,7 +3,7 @@ import { useState, useEffect } from "react";
 import { useRouter } from "next/router";
 import Head from "next/head";
 import useIsMobile from "@/hooks/useIsMobile";
-import { FaChevronDown, FaChevronUp, FaTags, FaInfoCircle } from "react-icons/fa";
+import { FaChevronDown, FaChevronUp, FaInfoCircle } from "react-icons/fa";
 import { motion } from "framer-motion";
 import sanitize from "@/utils/sanitize";
 import ActionButtons from "@/components/Common/ActionButtons";
@@ -88,19 +88,6 @@ export default function BlogDetails({ blogData, departments }) {
         const slug = slugify(categoryName);
         localStorage.setItem("departmentsList", JSON.stringify(departments));
         router.push(`/category/${slug}/`);
-    };
-
-    const tagSlugify = (text) =>
-        text
-            .replace(/&/g, "&")
-            .replace(/\s+/g, "-")
-            .replace(/-+/g, "-")
-            .trim();
-
-    const handleTagClick = (tagName) => {
-        const slug = tagSlugify(tagName);
-        localStorage.setItem("departmentsList", JSON.stringify(departments));
-        router.push(`/tag/${slug}/`);
     };
 
     const breadcrumbItems = [
@@ -300,24 +287,6 @@ export default function BlogDetails({ blogData, departments }) {
                             <BlogDisclaimer />
                         </div>
                     </div>
-                    {blogData?.tags && blogData.tags.length > 0 && (
-                        <div className="flex flex-wrap w-full gap-2 mt-2 mb-2">
-                            <FaTags className="text-pink-700 w-5 h-5 mt-1" />
-                            <p className="text-gray-600 text-sm">
-                                {blogData.tags.map((tag, index) => (
-                                    <span key={index}>
-                                        <button
-                                            onClick={() => handleTagClick(tag.name)}
-                                            className="hover:text-pink-700 transition-colors"
-                                        >
-                                            {tag.name}
-                                        </button>
-                                        {index < blogData.tags.length - 1 && ', '}
-                                    </span>
-                                ))}
-                            </p>
-                        </div>
-                    )}
                 </div>
             ) : (
                 <div className="mt-7 px-4 font-inter">
@@ -325,9 +294,9 @@ export default function BlogDetails({ blogData, departments }) {
                         <Breadcrumb items={breadcrumbItems} />
                     </div>
                     <h1 className="text-4xl text-pink-700 font-bold pl-6 mt-2">{blogData?.blogTitle}</h1>
-                    <div className="flex gap-4 p-3">
-                        <div className="flex-1 w-[65%] max-h-[1250px] overflow-y-auto pr-3">
-                            <div className="relative w-full min-h-full">
+                    <div className="flex items-start gap-4 p-3">
+                        <div className="flex-1 w-[65%] sticky top-24">
+                            <div className="relative w-full">
                                 <div className="p-4 relative">
                                     <motion.img
                                         src={blogData?.blogImage}
@@ -418,28 +387,10 @@ export default function BlogDetails({ blogData, departments }) {
                                         </>
                                     )}
                                     <BlogDisclaimer />
-                                    {blogData?.tags && blogData.tags.length > 0 && (
-                                        <div className="flex flex-wrap gap-2 mt-4 mb-4 ">
-                                            <FaTags className="text-pink-700 w-5 h-5 mt-1" />
-                                            <p className="text-gray-600">
-                                                {blogData.tags.map((tag, index) => (
-                                                    <span key={index}>
-                                                        <button
-                                                            onClick={() => handleTagClick(tag.name)}
-                                                            className="hover:text-pink-700 transition-colors"
-                                                        >
-                                                            {tag.name}
-                                                        </button>
-                                                        {index < blogData.tags.length - 1 && ', '}
-                                                    </span>
-                                                ))}
-                                            </p>
-                                        </div>
-                                    )}
                                 </div>
                             </div>
                         </div>
-                        <div className="w-[30%]">
+                        <div className="w-[30%] sticky top-24">
                             <h2 className="text-2xl mt-4 font-bold mb-4 border-b-4 border-pink-600 inline-block pb-1">
                                 Share this
                             </h2>
