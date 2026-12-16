@@ -42,14 +42,14 @@ export default function CallbackFooterSection() {
         if (!rawPath || typeof rawPath !== "string") return "";
         const trimmed = rawPath.trim();
         if (!trimmed || trimmed === "#") return trimmed;
-        if (
-            trimmed.startsWith("/") ||
-            trimmed.startsWith("#") ||
-            /^(https?:|tel:|mailto:|javascript:)/i.test(trimmed)
-        ) {
+        if (/^(https?:|tel:|mailto:|javascript:)/i.test(trimmed) || trimmed.startsWith("#")) {
             return trimmed;
         }
-        return `/${trimmed}`;
+        let path = trimmed.startsWith("/") ? trimmed : `/${trimmed}`;
+        if (!path.includes("?") && !path.includes("#") && !/\.[a-z0-9]+$/i.test(path) && !path.endsWith("/")) {
+            path = `${path}/`;
+        }
+        return path;
     };
 
     const handleLinkClick = (e, urlPath) => {
