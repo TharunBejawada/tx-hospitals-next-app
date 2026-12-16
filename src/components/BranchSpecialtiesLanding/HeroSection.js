@@ -10,6 +10,14 @@ const HeroSection = ({ location }) => {
         ? location.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ')
         : 'Miyapur'; // Default or dynamic location
 
+    const assetFolderMap = {
+        'banjara-hills': 'banjara-hills',
+        kachiguda: 'Kachiguda',
+        miyapur: 'Miyapur',
+        uppal: 'Uppal',
+    };
+    const assetFolder = assetFolderMap[location?.toLowerCase()] || formattedLocation;
+
     return (
         <section className="relative w-full flex flex-col md:flex-row" >
             {/* Left Box */}
@@ -50,7 +58,7 @@ const HeroSection = ({ location }) => {
             {/* Right Box (Image) */}
             <div className="w-full md:w-1/2 relative min-h-[250px] md:min-h-[500px] bg-black block md:block">
                 <Image
-                    src={`/assets/${formattedLocation}/Specialties_Banner.png`}
+                    src={`/assets/${assetFolder}/Specialties_Banner.png`}
                     alt={`TX Hospitals ${formattedLocation}`}
                     layout="fill"
                     objectFit="cover"
