@@ -326,7 +326,7 @@ export default function BlogDetails({ blogData, departments }) {
                     </div>
                     <h1 className="text-4xl text-pink-700 font-bold pl-6 mt-2">{blogData?.blogTitle}</h1>
                     <div className="flex gap-4 p-3">
-                        <div className="flex-1 w-[65%]">
+                        <div className="flex-1 w-[65%] max-h-[1250px] overflow-y-auto pr-3">
                             <div className="relative w-full min-h-full">
                                 <div className="p-4 relative">
                                     <motion.img
@@ -494,7 +494,7 @@ export default function BlogDetails({ blogData, departments }) {
                             <h2 className="text-2xl mt-4 font-bold mb-4 border-b-4 border-pink-600 inline-block pb-1">
                                 Categories
                             </h2>
-                            <ul className="divide-y divide-gray-200 max-h-[340px] overflow-y-auto pr-2">
+                            <ul className="divide-y divide-gray-200">
                                 {departments.map((dept, index) => (
                                     <li
                                         key={index}
