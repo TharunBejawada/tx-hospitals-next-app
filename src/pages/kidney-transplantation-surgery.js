@@ -124,7 +124,7 @@ export default function KidneyTransplantationSurgery() {
             title: "What is a Kidney Transplant?",
             paragraphs: [
                 "A kidney transplant is a surgical procedure in which a diseased or non-functioning kidney is replaced with a healthy kidney from a living donor or a deceased donor. It is recommended for patients with end-stage kidney disease or irreversible kidney failure when dialysis is no longer sufficient to maintain quality of life.",
-                <>With modern surgical techniques, meticulous patient selection and structured post-operative care, today <span className="text-[#B12C49] font-bold">Best Kidney Transplantation surgery in India</span> offers excellent long-term survival, improved energy levels and freedom from lifelong dialysis for eligible patients treated at <span className="text-[#B12C49] font-bold">TX Hospitals</span>.</>,
+                <>With modern surgical techniques, meticulous patient selection and structured post-operative care, today <span className="text-[#B12C49] font-bold">Best Kidney Transplantation surgery in Hyderabad</span> offers excellent long-term survival, improved energy levels and freedom from lifelong dialysis for eligible patients treated at <span className="text-[#B12C49] font-bold">TX Hospitals</span>.</>,
                 <>Our expert nephrology and transplant team at <span className="text-black font-bold">TX Hospitals</span> carefully evaluates each patient to determine suitability, optimal timing and the safest transplant approach, ensuring outcomes aligned with international standards followed by the Best Kidney Transplant Hospitals in Hyderabad.</>
             ]
         },
@@ -211,7 +211,7 @@ export default function KidneyTransplantationSurgery() {
         header: {
             title: "Expert Surgical Care &",
             highlightedPart: "Advanced Infrastructure",
-            description: `Kidney transplant surgeries at <span class="text-black font-bold">TX Hospitals</span> are performed by some of the most experienced <span class="text-black font-bold">Kidney transplant surgeons in India,</span> supported by advanced anaesthesia, critical care and surgical technology.`
+            description: `Kidney transplant surgeries at <span class="text-black font-bold">TX Hospitals</span> are performed by some of the most experienced <span class="text-black font-bold">Kidney transplant surgeons in Hyderabad,</span> supported by advanced anaesthesia, critical care and surgical technology.`
         },
         infrastructure: {
             title: "Our Infrastructure",
