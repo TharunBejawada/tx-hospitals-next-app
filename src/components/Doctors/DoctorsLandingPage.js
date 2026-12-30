@@ -17,6 +17,7 @@ const locations = [
     { value: "Kachiguda", label: "Kachiguda" },
     { value: "Banjara Hills", label: "Banjara Hills" },
     { value: "Miyapur", label: "Miyapur" },
+    { value: "Kurnool", label: "Kurnool" },
 ];
 
 const getAvailabilityDateInfo = (dayLabel) => {
@@ -92,6 +93,7 @@ export default function DoctorsLandingPage({ initialDoctors = null, initialLocat
             "banjara hills": "banjara-hills-doctors",
             "banjarahills": "banjara-hills-doctors",
             "miyapur": "miyapur-doctors",
+            "kurnool": "kurnool-doctors",
         };
         const key = String(newLocation || "").trim().toLowerCase();
         const targetUrl = key && slugMap[key]

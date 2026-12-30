@@ -34,6 +34,13 @@ const BRANCH_METADATA = {
         keywords: "doctors in Banjara Hills, top doctors in Banjara Hills Hyderabad, best surgeons in Banjara Hills, TX Hospitals Banjara Hills doctors list, hospital doctors Banjara Hills",
         heading: "Find Specialist Doctors in Banjara Hills, Hyderabad",
     },
+    "kurnool-doctors": {
+        location: "Kurnool",
+        title: "Best Specialist Doctors in Kurnool, Andhra Pradesh | TX Hospitals",
+        description: "Find specialist doctors in Kurnool, Andhra Pradesh at TX Hospitals. Search by specialty and view doctor profiles and qualifications. For appointments, call +91 91445 14459.",
+        keywords: "doctors in Kurnool, top doctors in Kurnool, best surgeons in Kurnool, TX Hospitals Kurnool doctors list, hospital doctors Kurnool",
+        heading: "Best Specialist Doctors at TX Hospitals Kurnool",
+    },
 };
 
 const BRANCH_SLUG_MAP = {
@@ -41,6 +48,7 @@ const BRANCH_SLUG_MAP = {
     "kachiguda-doctors": "kachiguda-doctors",
     "miyapur-doctors": "miyapur-doctors",
     "uppal-doctors": "uppal-doctors",
+    "kurnool-doctors": "kurnool-doctors",
 
     // Aliases to canonicalize
     "banjarahills-doctors": "banjara-hills-doctors",
@@ -49,10 +57,12 @@ const BRANCH_SLUG_MAP = {
     "kachiguda": "kachiguda-doctors",
     "miyapur": "miyapur-doctors",
     "uppal": "uppal-doctors",
+    "kurnool": "kurnool-doctors",
     "doctors-in-banjara-hills": "banjara-hills-doctors",
     "doctors-in-kachiguda": "kachiguda-doctors",
     "doctors-in-miyapur": "miyapur-doctors",
     "doctors-in-uppal": "uppal-doctors",
+    "doctors-in-kurnool": "kurnool-doctors",
 };
 
 export async function getServerSideProps(context) {

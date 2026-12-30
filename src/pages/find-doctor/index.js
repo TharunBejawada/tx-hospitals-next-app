@@ -11,6 +11,7 @@ const LOCATION_SLUG_MAP = {
     "banjara hills": "banjara-hills-doctors",
     "banjarahills": "banjara-hills-doctors",
     "miyapur": "miyapur-doctors",
+    "kurnool": "kurnool-doctors",
 };
 
 export async function getServerSideProps(context) {

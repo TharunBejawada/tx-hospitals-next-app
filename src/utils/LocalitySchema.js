@@ -51,6 +51,18 @@ const BRANCH_SCHEMA_META = {
         image: "https://txhospitals.in/assets/ContactUs/TX%20Hospitals%20Miyapur.webp",
         displayName: "Miyapur",
     },
+    "kurnool": {
+        name: "TX Hospitals, Kurnool",
+        url: "https://txhospitals.in/kurnool/",
+        streetAddress: "46/67, Budhawarpeta",
+        addressLocality: "Kurnool",
+        addressRegion: "Andhra Pradesh",
+        postalCode: "518002",
+        telephone: "+91 91445 14459",
+        coords: [15.8281, 78.0373],
+        image: "https://txhospitals.in/assets/Kurnool/hero.jpg",
+        displayName: "Kurnool",
+    },
 };
 
 export function getLocalityData(locationSlug) {
