@@ -60,13 +60,17 @@ export default function KurnoolPage({ initialDoctors = [], initialBlogs = [] }) 
     <SecondaryLayout>
       <Head>
         <title>
-          Multispeciality &amp; Transplant Hospitals in Kurnool | TX Hospitals
+          Multispeciality Hospital in Kurnool, AP | TX Hospitals Kurnool
         </title>
         <meta
           name="description"
-          content="TX Hospitals, Kurnool offers kidney and liver transplant care, 24/7 emergency care, and complete multispeciality treatment in Kurnool, Andhra Pradesh."
+          content="TX Hospitals Kurnool is a multispeciality hospital in Budhawarpeta, Kurnool, with specialist doctors, kidney care and 24/7 emergency care. Call +91 91445 14459 to book."
         />
-        <link rel="canonical" href="https://txhospitals.in/kurnool/" />
+        <meta
+          name="keywords"
+          content="multispeciality hospital in Kurnool, Best hospitals in Kurnool, Top hospitals in Kurnool"
+        />
+        <link rel="canonical" href="https://txhospitals.in/india/andhra-pradesh/kurnool/" />
       </Head>
       <LocalitySchema
         location="kurnool"

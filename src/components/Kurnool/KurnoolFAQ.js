@@ -8,10 +8,11 @@ const MapClient = dynamic(() => import("@/components/ContactUs/MapClient"), {
   ssr: false,
 });
 
-const MAP_COORDS = [15.8281, 78.0373];
+const MAP_COORDS = [15.8247, 78.04122];
 const MAP_NAME = "TX Hospitals, Kurnool, Andhra Pradesh";
+const GOOGLE_MAPS_LINK = "https://maps.app.goo.gl/wJBLCFVVE7BVBcdf6?g_st=iw";
 
-const FAQS = [
+const DEFAULT_FAQS = [
   {
     q: "How do I book an appointment at TX Hospitals, Kurnool?",
     a: "Use the booking form on this page, call or WhatsApp +91 91445 14459, or visit the reception desk.",
@@ -54,23 +55,29 @@ const FAQS = [
   },
 ];
 
-export default function KurnoolFAQ() {
+export default function KurnoolFAQ({
+  faqs = DEFAULT_FAQS,
+  faqSubtitle = "Quick answers to help you plan your visit.",
+  contactSubtitle = "Visit us in Kurnool, or call before you come and we will guide you.",
+}) {
   const handleGetDirections = () => {
-    openBranchInGoogleMaps(MAP_NAME, MAP_COORDS);
+    if (typeof window !== "undefined") {
+      window.open(GOOGLE_MAPS_LINK, "_blank", "noopener,noreferrer");
+    }
   };
 
   return (
     <section className={`${styles.band} ${styles.w} ${styles.faq}`} id="visit">
-      <FAQSchema faqs={FAQS.map((f) => ({ question: f.q, answer: f.a }))} />
+      <FAQSchema faqs={faqs.map((f) => ({ question: f.q, answer: f.a }))} />
       <div>
         <h2>
           Frequently Asked <em>Questions</em>
         </h2>
         <p className={styles.sh} style={{ marginBottom: "22px" }}>
-          Quick answers to help you plan your visit.
+          {faqSubtitle}
         </p>
 
-        {FAQS.map((item) => (
+        {faqs.map((item) => (
           <details key={item.q}>
             <summary>{item.q}</summary>
             <p>{item.a}</p>
@@ -78,15 +85,13 @@ export default function KurnoolFAQ() {
         ))}
       </div>
 
-      <div className={styles.addr}>
+      <div className={styles.addr} id="contact">
         <h2>
           Find <em>Us</em>
         </h2>
-        <p className={styles.sh}>
-          Visit us in Kurnool, or call before you come and we will guide you.
-        </p>
+        <p className={styles.sh}>{contactSubtitle}</p>
 
-        <div className={styles.map} style={{ height: 280, position: "relative", zIndex: 0 }}>
+        <div className={styles.map}>
           <MapClient coords={MAP_COORDS} name={MAP_NAME} />
         </div>
 

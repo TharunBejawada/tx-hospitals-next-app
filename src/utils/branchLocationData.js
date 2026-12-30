@@ -41,6 +41,15 @@ const BRANCH_LOCATION_DATA = {
         phoneHref: 'tel:+914043108108',
         blogLocation: 'Uppal',
     },
+    'kurnool': {
+        coords: [15.8247, 78.04122],
+        mapName: 'TX Hospitals, Kurnool, Andhra Pradesh',
+        displayName: 'Kurnool',
+        address: 'TX Hospitals, 46/67, Budhawarpeta, Kurnool, Andhra Pradesh 518002',
+        phone: '+91 91445 14459',
+        phoneHref: 'tel:+919144514459',
+        blogLocation: 'Kurnool',
+    },
 };
 
 /**

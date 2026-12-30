@@ -1,0 +1,243 @@
+.cdp {
+  position: relative;
+  width: 100%;
+}
+
+.trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  text-align: left;
+  font-family: Figtree, sans-serif;
+  cursor: pointer;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.triggerLight {
+  height: 48px;
+  margin-top: 5px;
+  padding: 0 12px;
+  border: 1px solid #b9a3ab;
+  border-radius: 9px;
+  background: #fff;
+  color: #1f1b1d;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.triggerLight:hover,
+.isOpen .triggerLight {
+  border-color: #BD385C;
+}
+
+.triggerLight:focus,
+.isOpen .triggerLight {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(189, 56, 92, 0.15);
+}
+
+.triggerDark {
+  height: 46px;
+  padding: 0 12px 0 44px;
+  border: 1px solid #ffffff66;
+  border-radius: 8px;
+  background: #57303f;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.triggerDark:hover,
+.isOpen .triggerDark {
+  border-color: #f0708f;
+}
+
+.triggerDark:focus,
+.isOpen .triggerDark {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(240, 112, 143, 0.25);
+}
+
+.val {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.isPlaceholderLight .val {
+  color: #6d6166;
+}
+
+.isPlaceholderDark .val {
+  color: #e7cdd6;
+}
+
+.calIco {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.85;
+}
+
+@keyframes cdpDrop {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.popover {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  width: 292px;
+  max-width: calc(100vw - 32px);
+  z-index: 65;
+  background: #fff;
+  border: 1.5px solid #e4dfe3;
+  border-radius: 14px;
+  box-shadow: 0 18px 40px -12px rgba(60, 10, 30, 0.32);
+  padding: 12px;
+  color: #1f1b1d;
+  animation: cdpDrop 0.16s ease-out both;
+}
+
+.popoverTop {
+  top: auto;
+  bottom: calc(100% + 6px);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.monthTitle {
+  font-size: 15px;
+  font-weight: 700;
+  color: #4b1029;
+}
+
+.navBtns {
+  display: flex;
+  gap: 4px;
+}
+
+.navBtn {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #e4dfe3;
+  border-radius: 8px;
+  background: #fff;
+  color: #1f1b1d;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.navBtn:hover {
+  background: #fdecee;
+  border-color: #BD385C;
+  color: #BD385C;
+}
+
+.navBtn svg {
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  font-size: 12px;
+  font-weight: 600;
+  color: #5f5a5d;
+  margin-bottom: 6px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+}
+
+.day {
+  height: 34px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #1f1b1d;
+  font-size: 13.5px;
+  font-weight: 500;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: background 0.12s ease, color 0.12s ease;
+}
+
+.day:hover:not(:disabled) {
+  background: #fdecee;
+  color: #BD385C;
+}
+
+.day:disabled {
+  color: #c2b8bd;
+  cursor: not-allowed;
+}
+
+.dayToday:not(.daySelected) {
+  border: 1.5px solid #BD385C;
+  color: #BD385C;
+  font-weight: 700;
+}
+
+.daySelected {
+  background: #BD385C !important;
+  color: #fff !important;
+  font-weight: 700;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid #ece8eb;
+}
+
+.footBtn {
+  border: 0;
+  background: transparent;
+  color: #BD385C;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.footBtn:hover {
+  background: #fdecee;
+}

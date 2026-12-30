@@ -31,7 +31,10 @@ const FALLBACK_BLOGS = [
   },
 ];
 
-export default function KurnoolBlogs({ initialBlogs = [] }) {
+export default function KurnoolBlogs({
+  initialBlogs = [],
+  subtitle = "Easy-to-read advice on kidney and liver health from TX Hospitals.",
+}) {
   const blogs =
     initialBlogs && initialBlogs.length > 0
       ? initialBlogs.slice(0, 3).map((b, idx) => ({
@@ -58,7 +61,7 @@ export default function KurnoolBlogs({ initialBlogs = [] }) {
           <h2>
             Health <em>Blogs</em>
           </h2>
-          <p>Easy-to-read advice on kidney and liver health from TX Hospitals.</p>
+          <p>{subtitle}</p>
         </div>
 
         <ul className={styles.blogs}>

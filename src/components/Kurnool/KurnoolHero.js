@@ -4,6 +4,8 @@ import axios from "axios";
 import { toast } from "react-toastify";
 import CONFIG from "@/config";
 import { submitMyKareLead } from "@/utils/leadService";
+import SearchableSelect from "@/components/Common/SearchableSelect";
+import DatePicker from "@/components/Common/DatePicker";
 import styles from "./Kurnool.module.css";
 
 const SPECIALITIES_LIST = [
@@ -114,6 +116,14 @@ export default function KurnoolHero({
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    if (!selectedPick) {
+      toast.error(`Please ${currentMeta.placeholder.toLowerCase()}`);
+      return;
+    }
+    if (!date) {
+      toast.error("Please select a preferred date");
+      return;
+    }
     const phoneRegex = /^[6-9]\d{9}$/;
     if (!phoneRegex.test(phone)) {
       toast.error("Please enter a valid 10-digit mobile number");
@@ -178,20 +188,8 @@ export default function KurnoolHero({
     }
   };
 
-  const handleSideTabClick = (tab) => {
-    onTabChange(tab);
-    const el = document.getElementById("book");
-    if (el) el.scrollIntoView({ behavior: "smooth" });
-    setTimeout(() => {
-      if (nameInputRef?.current) {
-        nameInputRef.current.focus({ preventScroll: true });
-      }
-    }, 250);
-  };
-
   return (
-    <>
-      <section className={styles.hero}>
+    <section className={styles.hero}>
         <div className={styles.pic1}>
           <img
             src="/assets/Kurnool/hero.jpg"
@@ -280,57 +278,81 @@ export default function KurnoolHero({
               </select>
             </label>
 
-            <label>
-              <span>{currentMeta.label}</span>
-              <svg className={styles.i} viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M11 2v2" />
-                <path d="M5 2v2" />
-                <path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1" />
-                <path d="M8 15a6 6 0 0 0 12 0v-3" />
-                <circle cx="20" cy="10" r="2" />
-              </svg>
-              <select
-                value={selectedPick}
-                onChange={(e) => onPickChange(e.target.value)}
-                required
-              >
-                <option value="">{currentMeta.placeholder}</option>
-                {currentMeta.options.length === 0 ? (
-                  <option value="" disabled>
-                    No data
-                  </option>
-                ) : (
-                  currentMeta.options.map((opt) => (
-                    <option key={opt} value={opt}>
-                      {opt}
-                    </option>
-                  ))
-                )}
-              </select>
-            </label>
+            <div>
+              <label style={{ marginBottom: 0 }}>
+                <span>{currentMeta.label}</span>
+              </label>
+              <div style={{ position: "relative" }}>
+                <svg
+                  className={styles.i}
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  style={{
+                    position: "absolute",
+                    left: 13,
+                    top: 13,
+                    color: "#f1d3dc",
+                    pointerEvents: "none",
+                    zIndex: 2,
+                  }}
+                >
+                  <path d="M11 2v2" />
+                  <path d="M5 2v2" />
+                  <path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1" />
+                  <path d="M8 15a6 6 0 0 0 12 0v-3" />
+                  <circle cx="20" cy="10" r="2" />
+                </svg>
+                <SearchableSelect
+                  id="kurnool-hero-pick"
+                  value={selectedPick}
+                  onChange={onPickChange}
+                  options={currentMeta.options}
+                  placeholder={currentMeta.placeholder}
+                  searchPlaceholder={`Search...`}
+                  emptyText="No data"
+                  variant="dark"
+                />
+              </div>
+            </div>
 
-            <label>
-              <span>Preferred date</span>
-              <svg className={styles.i} viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M8 2v4" />
-                <path d="M16 2v4" />
-                <rect width="18" height="18" x="3" y="4" rx="2" />
-                <path d="M3 10h18" />
-                <path d="M8 14h.01" />
-                <path d="M12 14h.01" />
-                <path d="M16 14h.01" />
-                <path d="M8 18h.01" />
-                <path d="M12 18h.01" />
-                <path d="M16 18h.01" />
-              </svg>
-              <input
-                type="date"
-                value={date}
-                min={todayMin}
-                onChange={(e) => setDate(e.target.value)}
-                required
-              />
-            </label>
+            <div>
+              <label style={{ marginBottom: 0 }}>
+                <span>Preferred date</span>
+              </label>
+              <div style={{ position: "relative" }}>
+                <svg
+                  className={styles.i}
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  style={{
+                    position: "absolute",
+                    left: 13,
+                    top: 13,
+                    color: "#f1d3dc",
+                    pointerEvents: "none",
+                    zIndex: 2,
+                  }}
+                >
+                  <path d="M8 2v4" />
+                  <path d="M16 2v4" />
+                  <rect width="18" height="18" x="3" y="4" rx="2" />
+                  <path d="M3 10h18" />
+                  <path d="M8 14h.01" />
+                  <path d="M12 14h.01" />
+                  <path d="M16 14h.01" />
+                  <path d="M8 18h.01" />
+                  <path d="M12 18h.01" />
+                  <path d="M16 18h.01" />
+                </svg>
+                <DatePicker
+                  id="kurnool-hero-date"
+                  value={date}
+                  min={todayMin}
+                  onChange={setDate}
+                  variant="dark"
+                />
+              </div>
+            </div>
 
             <button className={styles.btn} type="submit" disabled={loading}>
               <svg className={styles.i} viewBox="0 0 24 24" aria-hidden="true">
@@ -367,73 +389,5 @@ export default function KurnoolHero({
           </ul>
         </div>
       </section>
-
-      <div className={styles.side}>
-        <button
-          type="button"
-          style={{ "--c": "#BD385C" }}
-          aria-label="Book appointment"
-          onClick={() => handleSideTabClick("book")}
-        >
-          <svg className={styles.i} viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M8 2v4" />
-            <path d="M16 2v4" />
-            <path d="M21 13V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8" />
-            <path d="M3 10h18" />
-            <path d="M16 19h6" />
-            <path d="M19 16v6" />
-          </svg>
-          <span>Appointment</span>
-        </button>
-
-        <button
-          type="button"
-          style={{ "--c": "#7c3aed" }}
-          aria-label="Second opinion"
-          onClick={() => handleSideTabClick("opinion")}
-        >
-          <svg className={styles.i} viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
-            <path d="M12 7v6" />
-            <path d="M9 10h6" />
-          </svg>
-          <span>2nd Opinion</span>
-        </button>
-
-        <button
-          type="button"
-          className={styles.sideCheckup}
-          style={{ "--c": "#07835a" }}
-          aria-label="Book health checkup"
-          onClick={() => handleSideTabClick("checkup")}
-        >
-          <svg className={styles.i} viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="12" cy="12" r="10" />
-            <path d="m9 12 2 2 4-4" />
-          </svg>
-          <span>Checkup</span>
-        </button>
-
-        <a
-          href="https://wa.me/919144514459"
-          target="_blank"
-          rel="noopener noreferrer"
-          style={{ "--c": "#128c4a" }}
-          aria-label="WhatsApp"
-        >
-          <svg className={styles.i} viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
-          </svg>
-          <span>WhatsApp</span>
-        </a>
-
-        <a href="tel:+919144514459" style={{ "--c": "#2563eb" }} aria-label="Call us">
-          <svg className={styles.i} viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-          </svg>
-          <span>Call Us</span>
-        </a>
-      </div>
-    </>
   );
 }

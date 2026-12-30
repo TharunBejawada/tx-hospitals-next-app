@@ -94,7 +94,12 @@ function DoctorAvatarPlaceholder() {
   );
 }
 
-export default function KurnoolDoctors({ initialDoctors = [], onBookClick }) {
+export default function KurnoolDoctors({
+  initialDoctors = [],
+  onBookClick,
+  heading,
+  subtitle = "Meet the doctors who will care for you, and book a visit with the one you need.",
+}) {
   const [expanded, setExpanded] = useState(false);
 
   const doctors =
@@ -123,12 +128,13 @@ export default function KurnoolDoctors({ initialDoctors = [], onBookClick }) {
     <section className={`${styles.band} ${styles.w}`} id="doctors">
       <div className={styles.head}>
         <h2>
-          Top Specialists at <em>TX Hospitals Kurnool</em>
+          {heading || (
+            <>
+              Top Specialists at <em>TX Hospitals Kurnool</em>
+            </>
+          )}
         </h2>
-        <p>
-          Meet the doctors who will care for you, and book a visit with the one you
-          need.
-        </p>
+        <p>{subtitle}</p>
       </div>
 
       <ul

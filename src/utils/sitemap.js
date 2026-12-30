@@ -13,6 +13,7 @@ export const staticRoutes = [
     "/find-doctor/kachiguda-doctors/",
     "/find-doctor/miyapur-doctors/",
     "/find-doctor/uppal-doctors/",
+    "/find-doctor/kurnool-doctors/",
     "/disclaimer/",
     "/privacy-policy/",
     "/blog/",
@@ -24,6 +25,8 @@ export const staticRoutes = [
     "/miyapur/",
     "/banjara-hills/",
     "/kachiguda/",
+    "/india/andhra-pradesh/kurnool/",
+    "/india/andhra-pradesh/kurnool/specialties/",
     "/clinical-research/"
 ];
 
