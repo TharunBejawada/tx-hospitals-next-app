@@ -425,6 +425,28 @@
   color: #fff;
 }
 
+.cards i.iconImgWrap {
+  border: 0;
+  background: transparent;
+  overflow: visible;
+  padding: 0;
+}
+
+.cards i.iconImgWrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.2s ease;
+}
+
+.cards button:hover i.iconImgWrap {
+  background: transparent;
+}
+
+.cards button:hover i.iconImgWrap img {
+  transform: scale(1.06);
+}
+
 .cards .i {
   width: 40px;
   height: 40px;

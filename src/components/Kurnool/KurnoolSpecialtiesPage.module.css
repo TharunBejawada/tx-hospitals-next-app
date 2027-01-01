@@ -176,29 +176,71 @@
   flex-direction: column;
   padding: 0;
   border: 1px solid #edcfd7;
-  border-radius: 22px;
+  border-radius: 16px;
   overflow: hidden;
   background: #fff;
   color: var(--ink);
   text-align: left;
-  font: 600 18px/1.3 Figtree, sans-serif;
+  font: 600 16.5px/1.3 Figtree, sans-serif;
   cursor: pointer;
   position: relative;
-  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(123, 22, 66, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
 .depts button:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 16px 34px #7b16422e;
+  transform: translateY(-4px);
+  box-shadow: 0 12px 26px #7b164224;
   border-color: #d98ca2;
 }
 
-.depts img {
-  display: block;
+.deptMedia {
   width: 100%;
-  height: auto;
-  aspect-ratio: 5 / 4;
-  object-fit: cover;
+  height: 112px;
+  background: #fff;
+  border-bottom: 1px solid #f7e6eb;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+
+.deptMedia img {
+  display: block;
+  width: 76px;
+  height: 76px;
+  object-fit: contain;
+  transition: transform 0.25s ease;
+}
+
+.depts button:hover .deptMedia img {
+  transform: scale(1.07);
+}
+
+.deptFallbackIcon {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  border: 1px solid #dc9bae;
+  background: #fff5f7;
+  color: var(--red);
+  display: grid;
+  place-items: center;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.depts button:hover .deptFallbackIcon {
+  background: var(--red);
+  color: #fff;
+}
+
+.deptFallbackIcon svg {
+  width: 32px;
+  height: 32px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .depts span {
@@ -206,9 +248,9 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  padding: 16px 16px 16px 20px;
-  min-height: 82px;
+  gap: 10px;
+  padding: 14px 16px;
+  min-height: 64px;
 }
 
 .depts b {
@@ -217,8 +259,8 @@
 }
 
 .depts i {
-  width: 44px;
-  height: 44px;
+  width: 38px;
+  height: 38px;
   border-radius: 50%;
   background: var(--red);
   color: #fff;
@@ -233,8 +275,8 @@
 }
 
 .deptArrow {
-  width: 20px;
-  height: 20px;
+  width: 18px;
+  height: 18px;
   fill: none;
   stroke: currentColor;
   stroke-width: 2.2;
@@ -261,27 +303,32 @@
     display: none;
   }
   .depts button {
-    border-radius: 16px;
-    font-size: 16px;
+    border-radius: 14px;
+    font-size: 15px;
+  }
+  .deptMedia {
+    height: 92px;
+    padding: 12px;
+  }
+  .deptMedia img {
+    width: 64px;
+    height: 64px;
+  }
+  .deptFallbackIcon {
+    width: 58px;
+    height: 58px;
   }
   .depts span {
-    padding: 22px 10px 14px;
-    min-height: 78px;
-    justify-content: center;
-    text-align: center;
+    padding: 12px;
+    min-height: 56px;
   }
   .depts i {
-    position: absolute;
-    right: 10px;
-    top: 0;
-    width: 36px;
-    height: 36px;
-    margin-top: calc(80% - 20px);
-    border: 2px solid #fff;
+    width: 32px;
+    height: 32px;
   }
   .deptArrow {
-    width: 17px;
-    height: 17px;
+    width: 15px;
+    height: 15px;
   }
 }
 

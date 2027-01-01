@@ -64,9 +64,13 @@ const BranchSpecialtyPage = ({ pageData, error, targetLocation, targetSpeciality
     const formattedLocName = branch.name ? branch.name.replace("TX Hospitals, ", "") : currentLoc;
     const formattedSpecName = currentSpec ? currentSpec.split(/[-_]+/).map(w => w.charAt(0).toUpperCase() + w.slice(1).toLowerCase()).join(' ') : 'Specialty';
 
+    const locHref = currentLoc === 'kurnool' ? '/india/andhra-pradesh/kurnool/' : `/${currentLoc}/`;
+    const specLandingHref = currentLoc === 'kurnool' ? '/india/andhra-pradesh/kurnool/specialties/' : `/${currentLoc}/specialties/`;
+
     const breadcrumbItems = [
         { label: "Home", href: "/" },
-        { label: formattedLocName, href: `/${currentLoc}/` },
+        { label: formattedLocName, href: locHref },
+        { label: "Specialties", href: specLandingHref },
         { label: formattedSpecName }
     ];
 

@@ -18,7 +18,11 @@ import { getTopBranchDoctors } from "@/utils/branchDoctors";
 import BookAppointmentForm from "@/components/Blogs/BookAppointemntForm";
 import styles from "@/components/Kurnool/Kurnool.module.css";
 
-export default function KurnoolPage({ initialDoctors = [], initialBlogs = [] }) {
+export default function KurnoolPage({
+  initialDoctors = [],
+  initialBlogs = [],
+  initialSpecialities = [],
+}) {
   const [activeTab, setActiveTab] = useState("book");
   const [selectedPick, setSelectedPick] = useState("");
   const [extraSpecialtyOption, setExtraSpecialtyOption] = useState("");
@@ -76,7 +80,9 @@ export default function KurnoolPage({ initialDoctors = [], initialBlogs = [] }) 
         location="kurnool"
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "Kurnool" }]}
       />
-      <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "Kurnool" }]} />
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-2">
+        <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "Kurnool" }]} />
+      </div>
 
       <div className={styles.kurnoolRoot}>
         <KurnoolHero
@@ -89,7 +95,10 @@ export default function KurnoolPage({ initialDoctors = [], initialBlogs = [] }) 
           nameInputRef={nameInputRef}
         />
         <KurnoolAbout onBookClick={openBookModal} />
-        <KurnoolSpecialties onSelectSpecialty={handleSelectSpecialty} />
+        <KurnoolSpecialties
+          initialSpecialities={initialSpecialities}
+          onSelectSpecialty={handleSelectSpecialty}
+        />
         <KurnoolTransplant onBookClick={openBookModal} />
         <KurnoolDoctors
           initialDoctors={initialDoctors}
@@ -122,6 +131,21 @@ export async function getServerSideProps({ res }) {
 
   let initialDoctors = [];
   let initialBlogs = [];
+  let initialSpecialities = [];
+
+  try {
+    const specRes = await fetch(
+      `${CONFIG.API_BASE_URL}/api/specialities/${encodeURIComponent("Kurnool")}`
+    );
+    if (specRes.ok) {
+      const sData = await specRes.json();
+      if (Array.isArray(sData)) {
+        initialSpecialities = sData;
+      }
+    }
+  } catch (e) {
+    console.error("Failed to fetch specialities for Kurnool:", e);
+  }
 
   try {
     let docsRes = await fetch(`${CONFIG.API_BASE_URL}/getDoctorsList`);
@@ -144,17 +168,24 @@ export async function getServerSideProps({ res }) {
       const bData = await blogsRes.json();
       const rawBlogs = Array.isArray(bData)
         ? bData
+        : Array.isArray(bData?.Items)
+        ? bData.Items
         : Array.isArray(bData?.blogs)
         ? bData.blogs
         : Array.isArray(bData?.data)
         ? bData.data
         : [];
       initialBlogs = rawBlogs
-        .filter((b) => b.enabled !== false && b.isActive !== false)
+        .filter(
+          (b) =>
+            (b.status ? b.status === "active" : b.enabled !== false) &&
+            b.status !== "inactive" &&
+            b.enabled !== false
+        )
         .sort(
           (a, b) =>
-            new Date(b.createdAt || b.updatedAt || 0) -
-            new Date(a.createdAt || a.updatedAt || 0)
+            new Date(b.createdAt || b.timeline || b.updatedAt || 0) -
+            new Date(a.createdAt || a.timeline || a.updatedAt || 0)
         );
     }
   } catch (e) {
@@ -165,6 +196,7 @@ export async function getServerSideProps({ res }) {
     props: {
       initialDoctors,
       initialBlogs,
+      initialSpecialities,
     },
   };
 }
