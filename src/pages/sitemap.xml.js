@@ -9,6 +9,7 @@ const sitemaps = [
   "blogs-uppal.xml",
   "blogs-kachiguda.xml",
   "blogs-banjara-hills.xml",
+  "blogs-kurnool.xml",
   "disease-and-treatments.xml",
   "procedures.xml",
   "healthpackages.xml",
@@ -21,6 +22,7 @@ const sitemaps = [
   "localities-uppal.xml",
   "localities-kachiguda.xml",
   "localities-banjara-hills.xml"
+  ,"localities-kurnool.xml"
 ];
 
 export async function getServerSideProps({ res }) {
