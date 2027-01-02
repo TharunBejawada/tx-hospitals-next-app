@@ -18,6 +18,20 @@ export function middleware(request) {
   const isFile = /\.[a-zA-Z0-9]+$/.test(pathname);
   const isNextInternal = pathname.startsWith('/_next') || pathname.startsWith('/api/');
 
+  // 3. Permanently redirect any malformed .../biomedical-wastage... URLs to /biomedical-wastage/
+  const lowerPath = pathname.toLowerCase();
+  if (
+    !isFile &&
+    !isNextInternal &&
+    lowerPath.includes('/biomedical-wastage') &&
+    lowerPath !== '/biomedical-wastage' &&
+    lowerPath !== '/biomedical-wastage/'
+  ) {
+    url.pathname = '/biomedical-wastage/';
+    url.search = '';
+    return NextResponse.redirect(url, 301);
+  }
+
   if (!isFile && !isNextInternal && !pathname.endsWith('/')) {
     url.pathname = pathname + '/';
     redirectNeeded = true;

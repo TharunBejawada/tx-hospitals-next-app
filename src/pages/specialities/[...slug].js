@@ -82,6 +82,15 @@ export async function getServerSideProps(context) {
         }
     }
 
+    if (!initialRouteType) {
+        return {
+            redirect: {
+                destination: "/",
+                permanent: false,
+            },
+        };
+    }
+
     let initialData = null;
     let initialDoctors = null;
     const timeout = 6000;
